@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Su6ut6LooJE=",
+  "success": true,
+  "projectFilePath": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\DeliverHub.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mateu\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\mateu\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
