@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\_programowanie\\projects\\DeliverHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.infrastructure\\orders\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|solutionrelative:src\\deliverhub.infrastructure\\orders\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C2AADC-DADB-45EB-9C7C-D140BD74D209}|src\\DeliverHub.API\\DeliverHub.API.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C2AADC-DADB-45EB-9C7C-D140BD74D209}|src\\DeliverHub.API\\DeliverHub.API.csproj|solutionrelative:src\\deliverhub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.infrastructure\\migrations\\deliverhubdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|solutionrelative:src\\deliverhub.infrastructure\\migrations\\deliverhubdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.infrastructure\\migrations\\20260310133323_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|solutionrelative:src\\deliverhub.infrastructure\\migrations\\20260310133323_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\orderstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\orderstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.infrastructure\\orders\\irabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|solutionrelative:src\\deliverhub.infrastructure\\orders\\irabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C2AADC-DADB-45EB-9C7C-D140BD74D209}|src\\DeliverHub.API\\DeliverHub.API.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C2AADC-DADB-45EB-9C7C-D140BD74D209}|src\\DeliverHub.API\\DeliverHub.API.csproj|solutionrelative:src\\deliverhub.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.infrastructure\\deliverhubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|solutionrelative:src\\deliverhub.infrastructure\\deliverhubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2B00C58-D8DB-45DD-B41F-DADF771D954D}|src\\DeliverHub.Application\\DeliverHub.Application.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.application\\orders\\handlers\\createorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2B00C58-D8DB-45DD-B41F-DADF771D954D}|src\\DeliverHub.Application\\DeliverHub.Application.csproj|solutionrelative:src\\deliverhub.application\\orders\\handlers\\createorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C2AADC-DADB-45EB-9C7C-D140BD74D209}|src\\DeliverHub.API\\DeliverHub.API.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.api\\deliverhub.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1C2AADC-DADB-45EB-9C7C-D140BD74D209}|src\\DeliverHub.API\\DeliverHub.API.csproj|solutionrelative:src\\deliverhub.api\\deliverhub.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.infrastructure\\orders\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9972245-672F-4815-8945-B331BE7E2372}|src\\DeliverHub.Infrastructure\\DeliverHub.Infrastructure.csproj|solutionrelative:src\\deliverhub.infrastructure\\orders\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\common\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\common\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\events\\orderdeliveredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\events\\orderdeliveredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\events\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\events\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2B00C58-D8DB-45DD-B41F-DADF771D954D}|src\\DeliverHub.Application\\DeliverHub.Application.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.application\\orders\\handlers\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2B00C58-D8DB-45DD-B41F-DADF771D954D}|src\\DeliverHub.Application\\DeliverHub.Application.csproj|solutionrelative:src\\deliverhub.application\\orders\\handlers\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\events\\ordercancelledevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\events\\ordercancelledevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\factories\\orderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\factories\\orderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\factories\\iorederfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\factories\\iorederfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\orders\\orderpriority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\orders\\orderpriority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|d:\\_programowanie\\projects\\deliverhub\\src\\deliverhub.domain\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34664CB1-1DD9-4A3E-B173-9BB04EB92967}|src\\DeliverHub.Domain\\DeliverHub.Domain.csproj|solutionrelative:src\\deliverhub.domain\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRabbitMqPublisher.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Orders\\IRabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Infrastructure\\Orders\\IRabbitMqPublisher.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Orders\\IRabbitMqPublisher.cs",
+              "RelativeToolTip": "src\\DeliverHub.Infrastructure\\Orders\\IRabbitMqPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T12:04:50.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeliverHubDbContext.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\DeliverHubDbContext.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Infrastructure\\DeliverHubDbContext.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\DeliverHubDbContext.cs",
+              "RelativeToolTip": "src\\DeliverHub.Infrastructure\\DeliverHubDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:51:33.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.API\\Program.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\Program.cs",
+              "RelativeToolTip": "src\\DeliverHub.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:56:54.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateOrderHandler.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderHandler.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderHandler.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderHandler.cs",
+              "RelativeToolTip": "src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:28:17.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Orders\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Infrastructure\\Orders\\OrderRepository.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Orders\\OrderRepository.cs",
+              "RelativeToolTip": "src\\DeliverHub.Infrastructure\\Orders\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:35:05.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeliverHub.API",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\DeliverHub.API.csproj",
+              "RelativeDocumentMoniker": "src\\DeliverHub.API\\DeliverHub.API.csproj",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\DeliverHub.API.csproj",
+              "RelativeToolTip": "src\\DeliverHub.API\\DeliverHub.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T11:30:17.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\IOrderRepository.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\IOrderRepository.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:33:03.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Order.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\Order.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Order.cs*",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\Order.cs*",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:24:14.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260310133323_InitialCreate.Designer.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Migrations\\20260310133323_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Infrastructure\\Migrations\\20260310133323_InitialCreate.Designer.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Migrations\\20260310133323_InitialCreate.Designer.cs",
+              "RelativeToolTip": "src\\DeliverHub.Infrastructure\\Migrations\\20260310133323_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAASwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:52:43.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeliverHubDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Migrations\\DeliverHubDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Infrastructure\\Migrations\\DeliverHubDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Migrations\\DeliverHubDbContextModelSnapshot.cs",
+              "RelativeToolTip": "src\\DeliverHub.Infrastructure\\Migrations\\DeliverHubDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAASwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:52:45.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderStatusHistory.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\OrderStatusHistory.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\OrderStatusHistory.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\OrderStatusHistory.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\OrderStatusHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:52:26.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RabbitMqPublisher.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Orders\\RabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Infrastructure\\Orders\\RabbitMqPublisher.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Infrastructure\\Orders\\RabbitMqPublisher.cs",
+              "RelativeToolTip": "src\\DeliverHub.Infrastructure\\Orders\\RabbitMqPublisher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T12:05:06.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\OrderStatus.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\OrderStatus.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:27:01.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "src\\DeliverHub.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:27:09.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateOrderCommand.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderCommand.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderCommand.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderCommand.cs",
+              "RelativeToolTip": "src\\DeliverHub.Application\\Orders\\Handlers\\CreateOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:28:47.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderCancelledEvent.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Events\\OrderCancelledEvent.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\Events\\OrderCancelledEvent.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Events\\OrderCancelledEvent.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\Events\\OrderCancelledEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:05:59.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderDeliveredEvent.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Events\\OrderDeliveredEvent.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\Events\\OrderDeliveredEvent.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Events\\OrderDeliveredEvent.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\Events\\OrderDeliveredEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:17:59.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderFactory.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Factories\\OrderFactory.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\Factories\\OrderFactory.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Factories\\OrderFactory.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\Factories\\OrderFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:34:16.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DomainEvent.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Common\\DomainEvent.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Common\\DomainEvent.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Common\\DomainEvent.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Common\\DomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:20:04.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderCreatedEvent.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Events\\OrderCreatedEvent.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\Events\\OrderCreatedEvent.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Events\\OrderCreatedEvent.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\Events\\OrderCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:41:19.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IOrederFactory.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Factories\\IOrederFactory.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\Factories\\IOrederFactory.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\Factories\\IOrederFactory.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\Factories\\IOrederFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:33:53.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderPriority.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\OrderPriority.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\Orders\\OrderPriority.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\Orders\\OrderPriority.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\Orders\\OrderPriority.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:12:04.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "src\\DeliverHub.Domain\\IDomainEvent.cs",
+              "ToolTip": "D:\\_programowanie\\projects\\DeliverHub\\src\\DeliverHub.Domain\\IDomainEvent.cs",
+              "RelativeToolTip": "src\\DeliverHub.Domain\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:05:23.434Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

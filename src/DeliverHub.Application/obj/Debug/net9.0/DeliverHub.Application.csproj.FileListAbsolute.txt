@@ -1,0 +1,16 @@
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\bin\Debug\net9.0\DeliverHub.Application.deps.json
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\bin\Debug\net9.0\DeliverHub.Application.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\bin\Debug\net9.0\DeliverHub.Application.pdb
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\bin\Debug\net9.0\DeliverHub.Domain.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\bin\Debug\net9.0\DeliverHub.Domain.pdb
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.csproj.AssemblyReference.cache
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.AssemblyInfoInputs.cache
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.AssemblyInfo.cs
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.csproj.CoreCompileInputs.cache
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.sourcelink.json
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverH.4CBFCA8F.Up2Date
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\refint\DeliverHub.Application.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\DeliverHub.Application.pdb
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Application\obj\Debug\net9.0\ref\DeliverHub.Application.dll

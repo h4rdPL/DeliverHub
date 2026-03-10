@@ -1,0 +1,16 @@
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.csproj.AssemblyReference.cache
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.AssemblyInfoInputs.cache
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.AssemblyInfo.cs
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.csproj.CoreCompileInputs.cache
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.sourcelink.json
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\bin\Debug\net9.0\DeliverHub.Infrastructure.deps.json
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\bin\Debug\net9.0\DeliverHub.Infrastructure.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\bin\Debug\net9.0\DeliverHub.Infrastructure.pdb
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\bin\Debug\net9.0\DeliverHub.Domain.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\bin\Debug\net9.0\DeliverHub.Domain.pdb
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverH.5EE3AAE3.Up2Date
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\refint\DeliverHub.Infrastructure.dll
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\DeliverHub.Infrastructure.pdb
+D:\_programowanie\projects\DeliverHub\src\DeliverHub.Infrastructure\obj\Debug\net9.0\ref\DeliverHub.Infrastructure.dll
